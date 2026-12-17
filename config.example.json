@@ -1,0 +1,13 @@
+{
+  "theme": "light",
+  "library_root": "",
+  "window": "1366x685",
+  "gitee": {
+    "repo": "",
+    "branch": "master",
+    "token": "",
+    "author_email": "",
+    "enabled": false
+  },
+  "last_open": ""
+}
